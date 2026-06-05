@@ -22,7 +22,7 @@ export default function Layout() {
     <div className="layout">
       <aside className="sidebar">
         <div className="sidebar-brand">
-          <span className="brand-mark">C</span> CRM
+          <span className="brand-mark">G</span> Galdieri Rent
         </div>
         <nav className="sidebar-nav">
           {navItems.map(({ to, label, end, icon: Icon }) => (

@@ -10,7 +10,7 @@ export default function Welcome() {
     <div className="welcome">
       <header className="welcome-nav">
         <span className="welcome-brand">
-          <span className="brand-mark">C</span> CRM
+          <span className="brand-mark">G</span> Galdieri Rent
         </span>
         <Link className="btn btn-ghost" to={ctaTo}>
           {user ? 'Vai alla dashboard' : 'Accedi'}
@@ -18,7 +18,7 @@ export default function Welcome() {
       </header>
 
       <main className="welcome-hero">
-        <p className="welcome-eyebrow">Gestionale clienti</p>
+        <p className="welcome-eyebrow">Galdieri Rent · Gestionale clienti</p>
         <h1>Benvenuto nel tuo CRM</h1>
         <p className="welcome-subtitle">
           Tieni sotto controllo clienti, attività e risultati in un unico posto,
@@ -46,7 +46,7 @@ export default function Welcome() {
         ))}
       </section>
 
-      <footer className="welcome-footer">© {2026} CRM — Gestionale Clienti</footer>
+      <footer className="welcome-footer">© {2026} Galdieri Rent — Gestionale Clienti</footer>
     </div>
   )
 }

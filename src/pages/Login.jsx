@@ -23,8 +23,8 @@ export default function Login() {
   return (
     <div className="auth">
       <form className="auth-card" onSubmit={handleSubmit}>
-        <span className="brand-mark brand-mark-lg">C</span>
-        <h1>Accedi</h1>
+        <span className="brand-mark brand-mark-lg">G</span>
+        <h1>Galdieri Rent</h1>
         <p className="auth-hint">Demo: admin@crm.it / admin123</p>
         <label>
           Email
